@@ -2,6 +2,7 @@
 
 MATLAB simulation code of the article *Modeling and Tracking Control of a Water-Propelled Rocket*
 (Marcus Andre Menegatti da Costa, Alejandro Enrique Dzul López, Javier Moreno-Valenzuela and Arturo Tadeo Espinoza Fraire).
+Submitted to *Applied Sciences*, MDPI, 2026.
 
 The code contains the 6-DOF variable-mass model of the rocket (3-1-2 Euler angles), the outer PD position loop, the
 inner PD, SMC and CTA pointing loops, the wind estimator, the disturbance observers, and the scripts that reproduce
